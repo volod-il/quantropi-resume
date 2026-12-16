@@ -150,6 +150,16 @@ section[aria-labelledby="h-exp"] ul.bullets>li{border-bottom:0}section[aria-labe
 section[aria-labelledby="h-exp"] .story-wrap{visibility:visible}section[aria-labelledby="h-exp"] .story-inner{transition:visibility .3s}section[aria-labelledby="h-exp"] .story-wrap:not(.open) .story-inner{visibility:hidden}
 section[aria-labelledby="h-exp"] .story-wrap{border-top:1px solid rgba(16,23,67,.07)}section[aria-labelledby="h-exp"] .role+.role{margin-top:26px;padding-top:22px;border-top:2px solid rgba(16,23,67,.45)}
 @media (min-width:641px){.role-head{flex-wrap:nowrap}.role-title{flex:1 1 auto;min-width:0;text-align:left}.role-meta{flex:0 0 auto;white-space:nowrap}}
+.sk-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
+.sk-tab{min-height:44px;padding:0 13px;font-size:.9375rem;border:2px solid #101743;border-radius:999px;background:#fff;color:#101743;font-family:inherit;font-weight:700;cursor:pointer}
+.sk-tab:hover{background:#f4f4ff}
+.sk-tab[aria-selected="true"]{background:#101743;color:#fff;box-shadow:0 0 0 3px #c7aadc}
+.sk-tab:focus-visible{outline:3px solid #a87bc9;outline-offset:2px}
+.sk-panel{padding:14px 16px;background:#f4f4ff;border-left:4px solid #a87bc9;border-radius:0 var(--radius) var(--radius) 0}
+.sk-panel[hidden]{display:none}
+.sk-print{display:none}
+@media (max-width:640px){.sk-tabs{gap:6px}.sk-tab{padding:0 11px;font-size:.875rem}}
+@media print{.sk-tabs{display:none}.sk-panel,.sk-panel[hidden]{display:block!important;background:#fff;border:0;padding:0}.sk-print{display:block;font-size:1rem;margin:10px 0 0}}
 </style>
 </head>
 <body>
@@ -269,18 +279,18 @@ section[aria-labelledby="h-exp"] .story-wrap{border-top:1px solid rgba(16,23,67,
 
   <section class="skills" aria-labelledby="h-skills">
     <h2 id="h-skills">Core Skills &amp; Tools</h2>
-    <dl>
-      <dt>Marketing Strategy &amp; GTM</dt>
-      <dd style="margin:0"><ul><li>GTM Strategy</li><li>Product Positioning</li><li>Market Penetration</li><li>Demand Generation</li></ul></dd>
-      <dt>AI &amp; Automation</dt>
-      <dd style="margin:0"><ul><li>AI-powered content, research &amp; planning workflows</li><li>n8n</li><li>Claude Cowork</li><li>Perplexity</li><li>Zapier</li><li>HubSpot Workflows</li></ul></dd>
-      <dt>Demand Generation &amp; Channels</dt>
-      <dd style="margin:0"><ul><li>PPC/SEM/Paid Social (Google Ads, Microsoft Ads, LinkedIn Ads, Meta Ads, Reddit Ads)</li><li>ABM</li><li>Email Marketing &amp; Marketing Communications</li><li>SEO/GEO</li><li>Webinars, Event Support &amp; Partner Co-Marketing</li><li>Conversion Optimization</li></ul></dd>
-      <dt>Platforms &amp; Analytics</dt>
-      <dd style="margin:0"><ul><li>HubSpot</li><li>Salesforce</li><li>Google Analytics</li><li>Google Tag Manager</li><li>Search Console</li><li>SEMrush</li><li>Looker Studio</li><li>MS Clarity</li><li>Hotjar</li><li>WordPress</li></ul></dd>
-      <dt>Other</dt>
-      <dd style="margin:0"><ul><li>Lead Scoring &amp; Segmentation</li><li>Marketing Operations</li><li>A/B &amp; Incrementality Testing</li><li>Budget Management</li><li>Agency &amp; Vendor Management</li><li>Team Leadership</li><li>Project Management (Asana, Monday.com, Jira)</li></ul></dd>
-    </dl>
+    <div class="sk-tabs" role="tablist" aria-label="Skill groups">
+      <button type="button" role="tab" class="sk-tab" id="sktab-mkt" aria-controls="skpanel-mkt" aria-selected="true" tabindex="0">Marketing &amp; GTM</button>
+      <button type="button" role="tab" class="sk-tab" id="sktab-ai" aria-controls="skpanel-ai" aria-selected="false" tabindex="-1">AI &amp; Automation</button>
+      <button type="button" role="tab" class="sk-tab" id="sktab-dg" aria-controls="skpanel-dg" aria-selected="false" tabindex="-1">Channels</button>
+      <button type="button" role="tab" class="sk-tab" id="sktab-plat" aria-controls="skpanel-plat" aria-selected="false" tabindex="-1">Platforms &amp; Analytics</button>
+      <button type="button" role="tab" class="sk-tab" id="sktab-ops" aria-controls="skpanel-ops" aria-selected="false" tabindex="-1">Ops &amp; Leadership</button>
+    </div>
+      <div role="tabpanel" class="sk-panel" id="skpanel-mkt" aria-labelledby="sktab-mkt" tabindex="0"><h3 class="sk-print">Marketing &amp; GTM</h3><ul><li>GTM Strategy</li><li>Product Positioning</li><li>Market Penetration</li><li>Demand Generation</li></ul></div>
+      <div role="tabpanel" class="sk-panel" id="skpanel-ai" aria-labelledby="sktab-ai" tabindex="0"><h3 class="sk-print">AI &amp; Automation</h3><ul><li>AI-powered content, research &amp; planning workflows</li><li>n8n</li><li>Claude Cowork</li><li>Perplexity</li><li>Zapier</li><li>HubSpot Workflows</li></ul></div>
+      <div role="tabpanel" class="sk-panel" id="skpanel-dg" aria-labelledby="sktab-dg" tabindex="0"><h3 class="sk-print">Channels</h3><ul><li>PPC/SEM/Paid Social (Google Ads, Microsoft Ads, LinkedIn Ads, Meta Ads, Reddit Ads)</li><li>ABM</li><li>Email Marketing &amp; Marketing Communications</li><li>SEO/GEO</li><li>Webinars, Event Support &amp; Partner Co-Marketing</li><li>Conversion Optimization</li></ul></div>
+      <div role="tabpanel" class="sk-panel" id="skpanel-plat" aria-labelledby="sktab-plat" tabindex="0"><h3 class="sk-print">Platforms &amp; Analytics</h3><ul><li>HubSpot</li><li>Salesforce</li><li>Google Analytics</li><li>Google Tag Manager</li><li>Search Console</li><li>SEMrush</li><li>Looker Studio</li><li>MS Clarity</li><li>Hotjar</li><li>WordPress</li></ul></div>
+      <div role="tabpanel" class="sk-panel" id="skpanel-ops" aria-labelledby="sktab-ops" tabindex="0"><h3 class="sk-print">Ops &amp; Leadership</h3><ul><li>Lead Scoring &amp; Segmentation</li><li>Marketing Operations</li><li>A/B &amp; Incrementality Testing</li><li>Budget Management</li><li>Agency &amp; Vendor Management</li><li>Team Leadership</li><li>Project Management (Asana, Monday.com, Jira)</li></ul></div>
   </section>
 
   <section aria-labelledby="h-edu">
@@ -410,6 +420,12 @@ section[aria-labelledby="h-exp"] .story-wrap{border-top:1px solid rgba(16,23,67,
   if(window.matchMedia){var mq=window.matchMedia("print");if(mq.addListener)mq.addListener(function(e){if(e.matches)metrics.forEach(finish);});}
 })();
 
+</script>
+<script>
+(function(){var tabs=[].slice.call(document.querySelectorAll('.sk-tab'));if(!tabs.length)return;
+function sel(t,f){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});if(f)t.focus();}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t)});t.addEventListener('keydown',function(e){var j=null;if(e.key==='ArrowRight')j=(i+1)%tabs.length;else if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;else if(e.key==='Home')j=0;else if(e.key==='End')j=tabs.length-1;if(j!==null){e.preventDefault();sel(tabs[j],true);}});});
+sel(tabs[0]);})();
 </script>
 </body>
 </html>
