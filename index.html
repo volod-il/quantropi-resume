@@ -144,7 +144,7 @@ footer{border-top:1px solid var(--rule);margin-top:30px;padding:16px 0 28px;colo
 }
 
 .contact-line a{color:inherit;text-decoration:underline;text-underline-offset:2px}.contact-line a:hover{opacity:.8}
-.slide .qfull p:first-child::before{content:"\201C"}.slide .qfull p:last-child::after{content:"\201D"}.rec-all{margin:12px 0 0}
+.slide .qfull p:first-child::before{content:"\201C"}.slide .qfull p:last-child::after{content:"\201D"}.rec-all{margin:12px 0 0;text-align:center}.card-cta{display:flex;align-items:center;justify-content:center;min-height:110px;text-align:center}.card-cta a{color:var(--brand);font-weight:700;font-size:1.125rem;text-decoration:underline;text-underline-offset:3px}
 .recs .attr{text-align:right}.recs .attr span{display:block;text-align:right}
 section[aria-labelledby="h-exp"] ul.bullets>li{border-bottom:0}section[aria-labelledby="h-exp"] .story-wrap{margin-left:18px;border-top:1px solid var(--rule)}section[aria-labelledby="h-exp"] .story{margin:0 0 12px 0;border-radius:0 0 var(--radius) 0}section[aria-labelledby="h-exp"] ul.bullets>li:last-child .story-wrap:not(.open){border-top-color:transparent}
 section[aria-labelledby="h-exp"] .story-wrap{visibility:visible}section[aria-labelledby="h-exp"] .story-inner{transition:visibility .3s}section[aria-labelledby="h-exp"] .story-wrap:not(.open) .story-inner{visibility:hidden}
@@ -204,28 +204,33 @@ section[aria-labelledby="h-exp"] .role+.role{border-top:1px solid rgba(16,23,67,
     <h2 id="h-recs">Recommendations</h2>
     <div class="carousel" role="region" aria-roledescription="carousel" aria-label="LinkedIn recommendations">
       <div class="viewport" id="rec-viewport" tabindex="0" aria-label="Recommendations, swipe or use arrow keys">
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 4">
         <figure style="margin:0"><div class="card">
           <blockquote class="qfull" style="margin:0"><p>Ilya understands that pipeline is what drives everything else, and he treated building it as his core responsibility.</p><p>He was always testing new approaches, refining his outreach, and looking for the next opportunity.</p></blockquote>
           <figcaption class="attr">David Beaton <span>Director of Marketing, dominKnow</span></figcaption>
         </div></figure>
       </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3" inert="" aria-hidden="true">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 4" inert="" aria-hidden="true">
         <figure style="margin:0"><div class="card">
           <blockquote class="qfull" style="margin:0"><p>His strategic insights have been instrumental in enabling our company to reach new audiences… What sets Ilya apart is his ability to consistently deliver results.</p></blockquote>
           <figcaption class="attr">David Leichner <span>Chief Marketing Officer, Cybellum</span></figcaption>
         </div></figure>
       </div>
-      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3" inert="" aria-hidden="true">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 4" inert="" aria-hidden="true">
         <figure style="margin:0"><div class="card">
           <blockquote class="qfull" style="margin:0"><p>He brings a rare combination of strong execution and forward-thinking strategy to everything he does.</p><p class="gap">He consistently looks ahead at industry trends, evaluates what they mean for the business, and brings thoughtful recommendations on how we can evolve and improve.</p></blockquote>
           <figcaption class="attr">Crystal Hawkins <span>Director of Sales, dominKnow</span></figcaption>
         </div></figure>
       </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 4" inert="" aria-hidden="true">
+        <div class="card card-cta">
+          <a href="https://www.linkedin.com/in/ilya-volodarsky/details/recommendations/" target="_blank" rel="noopener noreferrer">Read full recommendations</a>
+        </div>
       </div>
-      <div class="cnav"><button type="button" class="arrow" id="rec-prev" aria-label="Previous recommendation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="dot" aria-label="Go to recommendation 1 of 3" aria-current="true"></button><button type="button" class="dot" aria-label="Go to recommendation 2 of 3" aria-current="false"></button><button type="button" class="dot" aria-label="Go to recommendation 3 of 3" aria-current="false"></button><button type="button" class="arrow" id="rec-next" aria-label="Next recommendation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></button></div>
+      </div>
+      <div class="cnav"><button type="button" class="arrow" id="rec-prev" aria-label="Previous recommendation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="dot" aria-label="Go to recommendation 1 of 4" aria-current="true"></button><button type="button" class="dot" aria-label="Go to recommendation 2 of 4" aria-current="false"></button><button type="button" class="dot" aria-label="Go to recommendation 3 of 4" aria-current="false"></button><button type="button" class="dot" aria-label="Go to recommendation 4 of 4" aria-current="false"></button><button type="button" class="arrow" id="rec-next" aria-label="Next recommendation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></button></div>
     </div>
-    <p class="rec-all"><a href="https://www.linkedin.com/in/ilya-volodarsky/details/recommendations/" target="_blank" rel="noopener noreferrer">Read all recommendations on LinkedIn</a></p>
+    <p class="rec-all"><a href="https://www.linkedin.com/in/ilya-volodarsky/details/recommendations/" target="_blank" rel="noopener noreferrer">Read all recommendations</a></p>
   </section>
 
   <section aria-labelledby="h-exp">
